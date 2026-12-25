@@ -2798,11 +2798,11 @@ abstract class AppLocalizations {
   /// **'Needs attention'**
   String get scorePoor;
 
-  /// No description provided for @noCheckupYet.
+  /// No description provided for @scoreNeedsCheckup.
   ///
   /// In en, this message translates to:
-  /// **'No checkup yet. Run one to include it in the score.'**
-  String get noCheckupYet;
+  /// **'Run a full checkup to get your health score.'**
+  String get scoreNeedsCheckup;
 
   /// No description provided for @scoreHow.
   ///
@@ -2813,7 +2813,7 @@ abstract class AppLocalizations {
   /// No description provided for @scoreExplain.
   ///
   /// In en, this message translates to:
-  /// **'The score combines what your phone reports right now. Anything Android doesn\'t share is left out instead of guessed.'**
+  /// **'The score combines your latest checkup with what your phone reports right now: battery health, temperature and free storage. Anything Android doesn\'t share is left out instead of guessed.'**
   String get scoreExplain;
 
   /// No description provided for @factorBattery.
@@ -5795,8 +5795,20 @@ abstract class AppLocalizations {
   /// No description provided for @csEmptyBody.
   ///
   /// In en, this message translates to:
-  /// **'Charges are recorded while SystemX\'s background features are on. Plug in your phone, and each charge will appear here with its speed and temperature.'**
+  /// **'Charges are recorded automatically, with no setting to turn on. Charge for at least 10 minutes and it will appear here with its speed and temperature.'**
   String get csEmptyBody;
+
+  /// No description provided for @csEmptyHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Still nothing after a charge? Your phone may be stopping SystemX in the background. Open app settings, tap Battery and choose Unrestricted.'**
+  String get csEmptyHelp;
+
+  /// No description provided for @csOpenAppSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Open app settings'**
+  String get csOpenAppSettings;
 
   /// No description provided for @csToFull.
   ///
@@ -5873,13 +5885,13 @@ abstract class AppLocalizations {
   /// No description provided for @onbAlertsTitle.
   ///
   /// In en, this message translates to:
-  /// **'Stay ahead of your battery'**
+  /// **'Live tools and battery alerts'**
   String get onbAlertsTitle;
 
   /// No description provided for @onbAlertsBody.
   ///
   /// In en, this message translates to:
-  /// **'Get alerts for charge limits, heat and low battery, and keep live stats in your notification bar. Both are optional.'**
+  /// **'See your internet speed in the status bar, watch FPS over any app and get a charge alarm. All optional.'**
   String get onbAlertsBody;
 
   /// No description provided for @onbChargeAlarm.
@@ -5888,11 +5900,11 @@ abstract class AppLocalizations {
   /// **'Charge alarm at 80%'**
   String get onbChargeAlarm;
 
-  /// No description provided for @onbLiveStatus.
+  /// No description provided for @onbSetUp.
   ///
   /// In en, this message translates to:
-  /// **'Live status in the notification bar'**
-  String get onbLiveStatus;
+  /// **'Set up'**
+  String get onbSetUp;
 
   /// No description provided for @onbArtCharged.
   ///
@@ -5900,11 +5912,17 @@ abstract class AppLocalizations {
   /// **'Charged to 80%. Unplug to protect your battery.'**
   String get onbArtCharged;
 
-  /// No description provided for @onbArtWarm.
+  /// No description provided for @onbArtSpeed.
   ///
   /// In en, this message translates to:
-  /// **'Phone is warm (42 °C). Close heavy apps for a while.'**
-  String get onbArtWarm;
+  /// **'Internet speed in your status bar: ↓ 12.4 MB/s ↑ 820 KB/s'**
+  String get onbArtSpeed;
+
+  /// No description provided for @onbArtFps.
+  ///
+  /// In en, this message translates to:
+  /// **'Floating monitor over any app: FPS, battery and heat'**
+  String get onbArtFps;
 
   /// No description provided for @bhEstimatedCapacity.
   ///
